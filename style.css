@@ -1,57 +1,59 @@
 :root {
-  --text: #222;
-  --muted: #666;
   --accent: #8b1a1a;
-  --line: #ddd;
 }
 
-* { box-sizing: border-box; }
-
-body {
-  max-width: 46rem;
-  margin: 0 auto;
-  padding: 3rem 1.25rem;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.05rem;
-  line-height: 1.6;
-  color: var(--text);
-  background: #fff;
-}
-
-h1 { margin: 0; font-size: 2rem; font-weight: normal; }
-
-h2 {
-  margin-top: 2.5rem;
-  padding-bottom: 0.3rem;
-  border-bottom: 1px solid var(--line);
-  font-size: 1.15rem;
-  font-weight: normal;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-.role { margin: 0.4rem 0 0; font-style: italic; }
-.affil { margin: 0.4rem 0 1rem; color: var(--muted); }
-
-nav { display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; }
+body { font-size: 1.02rem; }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-ul { padding-left: 1.2rem; }
-li { margin-bottom: 0.3rem; }
-
-dt { font-weight: bold; margin-top: 1rem; }
-dd { margin: 0.2rem 0 0; }
-
-.date, .muted { color: var(--muted); font-weight: normal; }
-.pub { margin: 0.6rem 0; }
-
-footer {
-  margin-top: 3rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.85rem;
-  color: var(--muted);
+.hero {
+  background: linear-gradient(135deg, #5c1010 0%, var(--accent) 60%, #b03a2e 100%);
 }
+.hero a { text-decoration: none; }
+
+.section-title {
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.tag {
+  background: #f6e7e5;
+  color: var(--accent);
+  font-weight: 500;
+  padding: 0.5em 0.9em;
+}
+
+.timeline {
+  border-left: 2px solid #e5c9c5;
+  padding-left: 1.25rem;
+}
+.timeline-item { position: relative; padding-bottom: 1.25rem; }
+.timeline-item:last-child { padding-bottom: 0; }
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.25rem - 6px);
+  top: 0.45rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.teaching li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid #eee;
+}
+.teaching li:last-child { border-bottom: 0; }
+
+.pub { margin-bottom: 1rem; }
+
+.nav-pills .nav-link { color: var(--accent); }
+.nav-pills .nav-link.active { background-color: var(--accent); color: #fff; }
+
+.lang { min-width: 2.75rem; font-weight: 600; }
